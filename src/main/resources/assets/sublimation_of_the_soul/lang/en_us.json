@@ -1,0 +1,6 @@
+{
+  "attribute.name.sublimation_of_the_soul.soul_exp": "Soul Experience",
+  "attribute.name.sublimation_of_the_soul.sublimation_count": "Sublimation Count",
+  "message.sublimation_of_the_soul.sublimated": "Your soul has sublimated! (Sublimation Count: %s)",
+  "command.sublimation_of_the_soul.status": "Sublimation Count: %s | Soul EXP: %s / %s | EXP Multiplier: x%s"
+}

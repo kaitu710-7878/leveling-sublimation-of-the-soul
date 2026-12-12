@@ -1,0 +1,6 @@
+{
+  "attribute.name.sublimation_of_the_soul.soul_exp": "魂の経験値",
+  "attribute.name.sublimation_of_the_soul.sublimation_count": "昇華回数",
+  "message.sublimation_of_the_soul.sublimated": "魂が昇華しました！（昇華回数: %s）",
+  "command.sublimation_of_the_soul.status": "昇華回数: %s | 魂の経験値: %s / %s | 獲得経験値倍率: x%s"
+}
