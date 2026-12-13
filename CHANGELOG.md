@@ -1,5 +1,15 @@
 # Changelog / 変更履歴
 
+## [1.0.0] - 2026-12-13
+
+### English
+- Official Release build (`1.0.0`) for Minecraft 1.20.1 Forge.
+- Verified event-driven Soul Experience progression, exponential EXP multiplier (`1 / 2^count`), overflow discard at 1000 EXP, and permanent AttributeModifiers.
+
+### 日本語
+- Minecraft 1.20.1 Forge 向けの正式リリース版（`1.0.0`）を公開。
+- イベント駆動型の魂の経験値獲得、指数関数的倍率（`1 / 2^昇華回数`）、1000到達時のオーバーフロー破棄、永続AttributeModifier付与を検証済み。
+
 ## [0.1.0-alpha] - 2026-12-12
 
 ### English
