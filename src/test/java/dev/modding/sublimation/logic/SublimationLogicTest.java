@@ -27,19 +27,19 @@ class SublimationLogicTest {
     @Test
     void testSublimationAndOverflowDiscard() {
         // Below threshold: accumulates normally
-        var r1 = SublimationLogic.applyExperienceGain(950.0, 0, 20.0, 1000.0);
+        var r1 = SublimationLogic.applyExperienceGain(750.0, 0, 20.0, 800.0);
         assertFalse(r1.sublimated());
-        assertEquals(970.0, r1.newSoulExp(), 1e-12);
+        assertEquals(770.0, r1.newSoulExp(), 1e-12);
         assertEquals(0, r1.newSublimationCount());
 
-        // Exactly 1000: sublimates, resets to 0
-        var r2 = SublimationLogic.applyExperienceGain(980.0, 0, 20.0, 1000.0);
+        // Exactly 800: sublimates, resets to 0
+        var r2 = SublimationLogic.applyExperienceGain(780.0, 0, 20.0, 800.0);
         assertTrue(r2.sublimated());
         assertEquals(0.0, r2.newSoulExp(), 1e-12);
         assertEquals(1, r2.newSublimationCount());
 
-        // Overflow (e.g. 980 + 500 = 1480): sublimates once, excess 480 is discarded
-        var r3 = SublimationLogic.applyExperienceGain(980.0, 2, 500.0, 1000.0);
+        // Overflow (e.g. 780 + 500 = 1280): sublimates once, excess 480 is discarded
+        var r3 = SublimationLogic.applyExperienceGain(780.0, 2, 500.0, 800.0);
         assertTrue(r3.sublimated());
         assertEquals(0.0, r3.newSoulExp(), 1e-12);
         assertEquals(3, r3.newSublimationCount());

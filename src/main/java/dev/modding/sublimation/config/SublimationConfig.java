@@ -33,13 +33,14 @@ public final class SublimationConfig {
         public final ForgeConfigSpec.DoubleValue armorToughnessPercentPerSublimation;
         public final ForgeConfigSpec.DoubleValue attackDamageFlatPerSublimation;
         public final ForgeConfigSpec.DoubleValue attackDamagePercentPerSublimation;
+        public final ForgeConfigSpec.DoubleValue allStatsTotalPercentPerSublimation;
 
         Common(ForgeConfigSpec.Builder builder) {
             builder.push("progression");
 
             sublimationThreshold = builder
                     .comment("Soul Experience required to trigger one Sublimation (excess EXP is discarded).")
-                    .defineInRange("sublimationThreshold", 1000.0, 1.0, Double.MAX_VALUE);
+                    .defineInRange("sublimationThreshold", 800.0, 1.0, Double.MAX_VALUE);
 
             onlyHostileMobs = builder
                     .comment("If true, only hostile mobs (implementing Enemy) grant Soul Experience.")
@@ -58,35 +59,39 @@ public final class SublimationConfig {
 
             maxHealthFlatPerSublimation = builder
                     .comment("Flat Max Health bonus per Sublimation.")
-                    .defineInRange("maxHealthFlatPerSublimation", 4.0, 0.0, 100000.0);
+                    .defineInRange("maxHealthFlatPerSublimation", 10.0, 0.0, 100000.0);
 
             maxHealthPercentPerSublimation = builder
-                    .comment("Percentage Max Health bonus (MULTIPLY_BASE) per Sublimation (0.05 = +5%).")
-                    .defineInRange("maxHealthPercentPerSublimation", 0.05, 0.0, 1000.0);
+                    .comment("Percentage Max Health bonus (MULTIPLY_BASE) per Sublimation (0.20 = +20%).")
+                    .defineInRange("maxHealthPercentPerSublimation", 0.20, 0.0, 1000.0);
 
             armorFlatPerSublimation = builder
                     .comment("Flat Armor bonus per Sublimation.")
-                    .defineInRange("armorFlatPerSublimation", 2.0, 0.0, 100000.0);
+                    .defineInRange("armorFlatPerSublimation", 10.0, 0.0, 100000.0);
 
             armorPercentPerSublimation = builder
-                    .comment("Percentage Armor bonus (MULTIPLY_BASE) per Sublimation (0.05 = +5%).")
-                    .defineInRange("armorPercentPerSublimation", 0.05, 0.0, 1000.0);
+                    .comment("Percentage Armor bonus (MULTIPLY_BASE) per Sublimation (0.20 = +20%).")
+                    .defineInRange("armorPercentPerSublimation", 0.20, 0.0, 1000.0);
 
             armorToughnessFlatPerSublimation = builder
                     .comment("Flat Armor Toughness bonus per Sublimation.")
-                    .defineInRange("armorToughnessFlatPerSublimation", 1.0, 0.0, 100000.0);
+                    .defineInRange("armorToughnessFlatPerSublimation", 10.0, 0.0, 100000.0);
 
             armorToughnessPercentPerSublimation = builder
-                    .comment("Percentage Armor Toughness bonus (MULTIPLY_BASE) per Sublimation (0.025 = +2.5%).")
-                    .defineInRange("armorToughnessPercentPerSublimation", 0.025, 0.0, 1000.0);
+                    .comment("Percentage Armor Toughness bonus (MULTIPLY_BASE) per Sublimation (0.20 = +20%).")
+                    .defineInRange("armorToughnessPercentPerSublimation", 0.20, 0.0, 1000.0);
 
             attackDamageFlatPerSublimation = builder
                     .comment("Flat Attack Damage bonus per Sublimation.")
-                    .defineInRange("attackDamageFlatPerSublimation", 0.5, 0.0, 100000.0);
+                    .defineInRange("attackDamageFlatPerSublimation", 5.0, 0.0, 100000.0);
 
             attackDamagePercentPerSublimation = builder
-                    .comment("Percentage Attack Damage bonus (MULTIPLY_BASE) per Sublimation (0.04 = +4%).")
-                    .defineInRange("attackDamagePercentPerSublimation", 0.04, 0.0, 1000.0);
+                    .comment("Percentage Attack Damage bonus (MULTIPLY_BASE) per Sublimation (0.20 = +20%).")
+                    .defineInRange("attackDamagePercentPerSublimation", 0.20, 0.0, 1000.0);
+
+            allStatsTotalPercentPerSublimation = builder
+                    .comment("All-stats total percentage bonus (MULTIPLY_TOTAL) applied to Max Health, Armor, Armor Toughness, and Attack Damage per Sublimation (0.10 = +10%).")
+                    .defineInRange("allStatsTotalPercentPerSublimation", 0.10, 0.0, 1000.0);
 
             builder.pop();
         }

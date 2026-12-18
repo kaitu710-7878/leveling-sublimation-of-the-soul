@@ -1,5 +1,19 @@
 # Changelog / 変更履歴
 
+## [1.1.0] - 2026-12-18
+
+### English
+- Lowered default `sublimationThreshold` from `1000.0` to `800.0`.
+- Updated default per-Sublimation flat bonuses: Max Health `+10.0`, Armor `+10.0`, Armor Toughness `+10.0`, Attack Damage `+5.0`.
+- Updated default per-Sublimation percentage (`MULTIPLY_BASE`) bonuses to `+20%` (`0.20`) for Max Health, Armor, Armor Toughness, and Attack Damage.
+- Added `allStatsTotalPercentPerSublimation` (default `0.10` = `+10%` `MULTIPLY_TOTAL` per Sublimation) applied to Max Health, Armor, Armor Toughness, and Attack Damage.
+
+### 日本語
+- デフォルトの昇華必要経験値（`sublimationThreshold`）を `1000.0` から `800.0` に変更。
+- 昇華1回あたりの実数値増加量のデフォルト値を変更：最大HP `+10.0`、防御力 `+10.0`、防具強度 `+10.0`、基礎攻撃力 `+5.0`。
+- 昇華1回あたりの割合増加量（`MULTIPLY_BASE`）のデフォルト値を、最大HP・防御力・防具強度・攻撃力のすべてで `+20%`（`0.20`）に変更。
+- 昇華ごとに上記4ステータスへ `+10%`（`MULTIPLY_TOTAL`）を付与する `allStatsTotalPercentPerSublimation`（デフォルト `0.10`）を追加。
+
 ## [1.0.0] - 2026-12-13
 
 ### English
